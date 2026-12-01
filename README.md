@@ -1,3 +1,7 @@
+# Archive notice
+
+Now released from the "Ambulance" repo.
+
 # Gurney
 
 Gurney is a small tool to extract dependencies from project files and report
